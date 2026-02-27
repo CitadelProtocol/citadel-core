@@ -41,9 +41,6 @@ Citadel Protocol is actively live and running securely on Base Mainnet.
 * **CitadelRegistry**: [`0xc2BFb17D19836772912D041162a67D387803d044`](https://basescan.org/address/0xc2BFb17D19836772912D041162a67D387803d044)
 * **RiskEngine**: [`0x5943214090934B593442e8f26714A2bB64554d10`](https://basescan.org/address/0x5943214090934B593442e8f26714A2bB64554d10)
 
-> 💡 **Advanced usage & UI Integration:**  
-> For complete details on module addresses (Loop, Flash Leverage, Rebalance), interface call examples, and data encoding layouts used by our Next.js UI:  
-> 👉 **[View docs/FRONTEND_BASE.md](docs/FRONTEND_BASE.md)**
 
 ---
 
@@ -60,3 +57,4 @@ To get notified about updates, integrations, and new Base ecosystem features:
 <div align="center">
   © 2026 Citadel Protocol. Live on <a href="https://base.org/">Base</a>.
 </div>
+
